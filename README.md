@@ -58,6 +58,8 @@ SSH brute-force activity is one of the most common wide-net scanning
 techniques used globally. Azure and other cloud platforms are
 routinely scanned within minutes of deployment.
 
+Sample logs in 00_logs/ come from a lab Azure VM used for training.
+
 ## 👤 Author
 **cyberweles**  
 GitHub: https://github.com/cyberweles
