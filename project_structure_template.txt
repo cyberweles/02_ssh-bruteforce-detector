@@ -1,0 +1,11 @@
+02_ssh-bruteforce-detector/
+├── 00_logs/                     # Raw logs or sample input data
+│   ├── auth_azure.log           # Optional copy of /var/log/auth.log for testing
+│   └── auth_azure_clean.log	 # New file after converting
+├── 01_scripts/                  # Python scripts, tools, parsers
+│   ├── ssh_bruteforce_detector.py
+│   └── convert_auth_azure.py	 # Converts raw auth_azure.log file
+├── 02_results/                  # Output files, reports, extracted artifacts
+│   └── results.txt              # Saved results to simple file
+├── README.md                    # Project documentation
+└── project_structure_template.txt

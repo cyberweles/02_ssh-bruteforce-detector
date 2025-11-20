@@ -1,0 +1,8 @@
+[+] SSH brute-force detector (simple)
+[+] Log file: 00_logs/auth_azure_clean.log
+[+] Total suspicious SSH entries: 8
+[+] Unique IPs with failed logins: 2
+
+Top 10 IPs:
+1. 222.114.51.109 -> 1 attempts
+2. 2.57.121.112 -> 1 attempts

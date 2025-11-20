@@ -1,0 +1,41 @@
+"Enable succeeded: 
+[stdout]
+196333]: Received disconnect from 222.114.51.109 port 60392:11: disconnected by user [preauth]
+Nov 19 11:27:07 vm-sentinel-test sshd[196333]: Disconnected from invalid user pi 222.114.51.109 port 60392 [preauth]
+Nov 19 11:27:09 vm-sentinel-test sshd[196335]: Invalid user baikal from 222.114.51.109 port 60800
+Nov 19 11:27:09 vm-sentinel-test sshd[196335]: Received disconnect from 222.114.51.109 port 60800:11: disconnected by user [preauth]
+Nov 19 11:27:09 vm-sentinel-test sshd[196335]: Disconnected from invalid user baikal 222.114.51.109 port 60800 [preauth]
+Nov 19 11:33:48 vm-sentinel-test sshd[196518]: Invalid user  from 2.57.121.112 port 61462
+Nov 19 11:33:48 vm-sentinel-test sshd[196518]: Received disconnect from 2.57.121.112 port 61462:11: Bye [preauth]
+Nov 19 11:33:48 vm-sentinel-test sshd[196518]: Disconnected from invalid user  2.57.121.112 port 61462 [preauth]
+Nov 19 11:34:16 vm-sentinel-test sshd[196532]: Received disconnect from 193.46.255.159 port 16272:11:  [preauth]
+Nov 19 11:34:16 vm-sentinel-test sshd[196532]: Disconnected from authenticating user root 193.46.255.159 port 16272 [preauth]
+Nov 19 11:35:01 vm-sentinel-test CRON[196545]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 19 11:35:01 vm-sentinel-test CRON[196545]: pam_unix(cron:session): session closed for user root
+Nov 19 11:45:01 vm-sentinel-test CRON[196790]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 19 11:45:01 vm-sentinel-test CRON[196790]: pam_unix(cron:session): session closed for user root
+Nov 19 11:46:24 vm-sentinel-test sshd[196828]: Received disconnect from 193.46.255.20 port 62196:11:  [preauth]
+Nov 19 11:46:24 vm-sentinel-test sshd[196828]: Disconnected from authenticating user root 193.46.255.20 port 62196 [preauth]
+Nov 19 11:55:01 vm-sentinel-test CRON[197032]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 19 11:55:01 vm-sentinel-test CRON[197032]: pam_unix(cron:session): session closed for user root
+Nov 19 11:57:07 vm-sentinel-test sshd[197082]: Received disconnect from 193.46.255.217 port 57086:11:  [preauth]
+Nov 19 11:57:07 vm-sentinel-test sshd[197082]: Disconnected from authenticating user root 193.46.255.217 port 57086 [preauth]
+Nov 19 12:05:01 vm-sentinel-test CRON[197274]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 19 12:05:01 vm-sentinel-test CRON[197274]: pam_unix(cron:session): session closed for user root
+Nov 19 12:09:05 vm-sentinel-test sshd[197413]: Received disconnect from 193.46.255.217 port 59896:11:  [preauth]
+Nov 19 12:09:05 vm-sentinel-test sshd[197413]: Disconnected from authenticating user root 193.46.255.217 port 59896 [preauth]
+Nov 19 12:15:01 vm-sentinel-test CRON[197558]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 19 12:15:01 vm-sentinel-test CRON[197558]: pam_unix(cron:session): session closed for user root
+Nov 19 12:17:01 vm-sentinel-test CRON[197606]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 19 12:17:01 vm-sentinel-test CRON[197606]: pam_unix(cron:session): session closed for user root
+Nov 19 12:19:16 vm-sentinel-test sshd[197659]: Received disconnect from 193.46.255.217 port 20440:11:  [preauth]
+Nov 19 12:19:16 vm-sentinel-test sshd[197659]: Disconnected from authenticating user root 193.46.255.217 port 20440 [preauth]
+Nov 19 12:25:01 vm-sentinel-test CRON[197805]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 19 12:25:01 vm-sentinel-test CRON[197805]: pam_unix(cron:session): session closed for user root
+Nov 19 12:30:27 vm-sentinel-test sshd[197948]: Received disconnect from 193.46.255.217 port 34376:11:  [preauth]
+Nov 19 12:30:27 vm-sentinel-test sshd[197948]: Disconnected from authenticating user root 193.46.255.217 port 34376 [preauth]
+Nov 19 12:30:57 vm-sentinel-test sudo:     root : PWD=/var/lib/waagent/run-command/download/0 ; USER=root ; COMMAND=/usr/bin/cat /var/log/auth.log
+Nov 19 12:30:57 vm-sentinel-test sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=0)
+
+[stderr]
+"
